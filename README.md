@@ -65,6 +65,7 @@ If you find this repository helpful, feel free to star it!
 | [0088-merge-sorted-array](https://github.com/Rikeshhsinha/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rikeshhsinha/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Rikeshhsinha/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Rikeshhsinha/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Rikeshhsinha/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
@@ -82,6 +83,7 @@ If you find this repository helpful, feel free to star it!
 | [0074-search-a-2d-matrix](https://github.com/Rikeshhsinha/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Rikeshhsinha/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rikeshhsinha/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Rikeshhsinha/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Two Pointers
