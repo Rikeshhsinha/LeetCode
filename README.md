@@ -87,6 +87,7 @@ If you find this repository helpful, feel free to star it!
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Rikeshhsinha/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0367-valid-perfect-square](https://github.com/Rikeshhsinha/LeetCode/tree/master/0367-valid-perfect-square) |
 ## Two Pointers
 |  |
 | ------- |
@@ -111,6 +112,7 @@ If you find this repository helpful, feel free to star it!
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Rikeshhsinha/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rikeshhsinha/LeetCode/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/Rikeshhsinha/LeetCode/tree/master/0367-valid-perfect-square) |
 | [2965-find-missing-and-repeated-values](https://github.com/Rikeshhsinha/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
