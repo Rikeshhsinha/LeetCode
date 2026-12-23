@@ -71,6 +71,7 @@ If you find this repository helpful, feel free to star it!
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Rikeshhsinha/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Rikeshhsinha/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Rikeshhsinha/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1572-matrix-diagonal-sum](https://github.com/Rikeshhsinha/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [2965-find-missing-and-repeated-values](https://github.com/Rikeshhsinha/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
@@ -87,6 +88,7 @@ If you find this repository helpful, feel free to star it!
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Rikeshhsinha/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Rikeshhsinha/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Rikeshhsinha/LeetCode/tree/master/0367-valid-perfect-square) |
 ## Two Pointers
 |  |
@@ -102,6 +104,7 @@ If you find this repository helpful, feel free to star it!
 | [0283-move-zeroes](https://github.com/Rikeshhsinha/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Rikeshhsinha/LeetCode/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/Rikeshhsinha/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Math
 |  |
 | ------- |
@@ -119,6 +122,7 @@ If you find this repository helpful, feel free to star it!
 | ------- |
 | [0001-two-sum](https://github.com/Rikeshhsinha/LeetCode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Rikeshhsinha/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/Rikeshhsinha/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Bit Manipulation
 |  |
@@ -136,6 +140,7 @@ If you find this repository helpful, feel free to star it!
 | [0075-sort-colors](https://github.com/Rikeshhsinha/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Rikeshhsinha/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Rikeshhsinha/LeetCode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Rikeshhsinha/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
 | ------- |
